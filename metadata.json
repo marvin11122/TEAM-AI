@@ -1,0 +1,6 @@
+{
+  "name": "VibeCode Studio",
+  "description": "An ultra-modern, aesthetic AI code editor and preview environment powered by Gemini 2.5 Flash. Generates multi-file web projects instantly with a live preview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
